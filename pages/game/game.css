@@ -1,0 +1,49 @@
+.container{
+
+ width:352px;
+ height:486px;
+
+ background:#000;
+
+ flex-direction:column;
+
+}
+
+
+#mazeCanvas{
+
+ width:352px;
+ height:400px;
+
+}
+
+
+.hud{
+
+ height:50px;
+
+ flex-direction:row;
+
+ justify-content:space-around;
+
+}
+
+
+text{
+
+ color:white;
+
+ font-size:22px;
+
+}
+
+
+.message{
+
+ color:#00ffcc;
+
+ text-align:center;
+
+ font-size:26px;
+
+}

@@ -1,0 +1,23 @@
+{
+  "package": "com.velagame.treasuremaze",
+  "name": "Vela Treasure Maze",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+
+  "minPlatformVersion": 1100,
+
+  "display": {
+    "orientation": "portrait",
+    "backgroundColor": "#000000"
+  },
+
+  "features": [
+    {
+      "name": "system.vibrate"
+    }
+  ],
+
+  "pages": [
+    "pages/game/game"
+  ]
+}

@@ -1,0 +1,48 @@
+<div class="container">
+
+
+  <canvas
+    id="mazeCanvas"
+  ></canvas>
+
+
+  <div class="hud">
+
+
+    <text>
+      ❤️ {{hp}}
+    </text>
+
+
+    <text>
+      🟡 {{treasure}}/8
+    </text>
+
+
+    <text>
+      🔋 {{energy}}
+    </text>
+
+
+  </div>
+
+
+
+  <div
+    class="message"
+  >
+
+    {{message}}
+
+  </div>
+
+
+</div>
+<div 
+ class="container"
+
+ ontouchstart="touchStart"
+
+ ontouchend="touchEnd"
+
+>
